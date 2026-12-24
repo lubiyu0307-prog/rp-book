@@ -1,6 +1,6 @@
 {
- "name": "提示詞點唱機",
- "short_name": "點唱機",
+ "name": "JUKE BOX",
+ "short_name": "JUKE BOX",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
